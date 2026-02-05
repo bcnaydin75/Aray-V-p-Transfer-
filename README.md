@@ -1,8 +1,8 @@
-# 🚗 Style VIP Transfer
+# 🚗 Aray Vıp  Transfer
 
 > **Lüks Araç Kiralama ve VIP Transfer Hizmetleri için Modern Web Sitesi**
 
-Style VIP Transfer, VIP araç kiralama ve transfer hizmetleri sunan firmalar için geliştirilmiş, şık arayüze sahip bir kurumsal web sitesidir. Bursa İnegöl merkezli hizmet veren firma, lüks segment araçları ile tüm Türkiye'ye hizmet sunmaktadır.
+Aray Vıp Transfer, VIP araç kiralama ve transfer hizmetleri sunan firmalar için geliştirilmiş, şık arayüze sahip bir kurumsal web sitesidir. Bursa İnegöl merkezli hizmet veren firma, lüks segment araçları ile tüm Türkiye'ye hizmet sunmaktadır.
 
 **🌐 Canlı Site:** [araytransfer.gt.tc](https://araytransfer.gt.tc)
 
@@ -47,48 +47,9 @@ Style VIP Transfer, VIP araç kiralama ve transfer hizmetleri sunan firmalar iç
 - **İkonlar**: Font Awesome 6.0
 - **Harita**: Google Maps API
 
----
 
-## 📦 Kurulum
 
-### Gereksinimler
-- XAMPP (veya benzeri PHP geliştirme ortamı)
-- PHP 7.4 veya üzeri
-- MySQL/MariaDB
-- Modern web tarayıcısı
 
-### Adımlar
-
-1. **Projeyi İndirin**
-   ```bash
-   git clone [repository-url]
-   cd aa
-   ```
-
-2. **XAMPP'i Başlatın**
-   - XAMPP Control Panel'i açın
-   - Apache ve MySQL servislerini başlatın
-
-3. **Projeyi Yerleştirin**
-   - Proje dosyalarını `C:\xampp\htdocs\aa` klasörüne kopyalayın
-   - (veya mevcut konumda zaten bulunuyorsa bu adımı atlayın)
-
-4. **Veritabanı Kurulumu** (Gerekirse)
-   - phpMyAdmin'e giriş yapın: `http://localhost/phpmyadmin`
-   - Gerekli tabloları oluşturun (şu an için araçlar `araclar.php` dosyasında statik olarak tanımlı)
-
-5. **Projeyi Çalıştırın**
-   - Tarayıcınızda şu adresi açın: `http://localhost/aa`
-   - Veya: `http://localhost/aa/index.php`
-
-### Notlar
-- Proje şu an için statik veri yapısı kullanmaktadır (`araclar.php`)
-- Veritabanı entegrasyonu için `araclar.php` dosyasını MySQL sorguları ile güncelleyebilirsiniz
-- `uploads/` klasörü araç görselleri için kullanılmaktadır
-
----
-
-## 👨‍💻 Geliştirici Notu
 
 Bu proje, **Selçuk Üniversitesi Bilgisayar Programcılığı** bölümü öğrencisi **Burakcan Aydın** tarafından geliştirilmiştir. 
 
@@ -112,7 +73,6 @@ arayyazilim@gmail.com
 +90 551 380 16 75
 
 ### 🔗 Sosyal Medya
-- [Instagram](https://www.instagram.com/stylevip16_?igsh=MTJhZnozM3dlcmNoNQ==)
 
 ---
 
