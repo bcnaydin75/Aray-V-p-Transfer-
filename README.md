@@ -93,9 +93,8 @@ aa/
 
 **Burakcan Aydın**  
 Selçuk Üniversitesi — Bilgisayar Programcılığı  
-Aray Yazılım
 
-- E-posta: arayyazilim@gmail.com
+- E-posta: burakcanaydin75@gmail.com
 - Telefon: +90 551 380 16 75
 - Depo: [github.com/bcnaydin75/Aray-V-p-Transfer-](https://github.com/bcnaydin75/Aray-V-p-Transfer-)
 
